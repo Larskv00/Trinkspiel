@@ -86,7 +86,7 @@ def film(name, label):
     if not found: say("  nothing to film:", label); return False
     x1, y1, x2, y2 = found[-1]
     motion(True); time.sleep(0.8)
-    camera = subprocess.Popen(["adb", "shell", "screenrecord", "--time-limit", "5", "--size", "720x1560", "--bit-rate", "8000000", "/sdcard/film.mp4"])
+    camera = subprocess.Popen(["adb", "shell", "screenrecord", "--time-limit", "5", "--bit-rate", "8000000", "/sdcard/film.mp4"])
     time.sleep(1.3); sh("input", "tap", str((x1 + x2) // 2), str((y1 + y2) // 2)); camera.wait(20); time.sleep(0.5)
     adb("pull", "/sdcard/film.mp4", str(OUT / f"{name}.mp4")); say("  film:", name); motion(False); time.sleep(1.5)
     return True
@@ -105,16 +105,24 @@ def play(prefix, people, amount, films=False):
             if not (films and film(f"{prefix}-{i + 1}-auf-{CARDS[i + 1]}", "Skip (")): tap("Skip (", 3)
             continue
         tap("Skip (", 1.4)
-        if not (films and i < 3 and film(f"{prefix}-{i + 1}-auf-{CARDS[i + 1]}", "Niemand trinkt")): tap("Niemand trinkt", 3)
+        if not (films and film(f"{prefix}-{i + 1}-auf-{CARDS[i + 1]}", "Niemand trinkt")): tap("Niemand trinkt", 3)
+
+def half(on):
+    """The same phone with a quarter of the pixels, so the slow graphics of the emulator get more pictures into a film."""
+    global scale
+    sh("wm", "size", "540x1170" if on else "1080x2340"); sh("wm", "density", "240" if on else "480"); scale = 1.5 if on else 3; time.sleep(3)
 
 motion(False)
 launch(12); shot("start")
-play("8", 8, 6, films=True)
-play("12", 12, 6)
-play("5", 5, 4)
-sh("settings", "put", "system", "font_scale", "1.3"); time.sleep(2)
-play("gross-8", 8, 4)
-sh("settings", "put", "system", "font_scale", "1.0")
-tap("Bierdeckel", 1.8); shot("bierdeckel"); tap("Max:", 1.5, must=False); shot("deckel-aendern")
+play("12", 12, 3)
+half(True)
+play("film", 8, 6, films=True)
+film("film-zurueck", "‹ Vorherige Karte"); shot("film-zurueck")
+launch(); tap("Spielmodus", 2); tap("Vorheriger Modus", 1.5); tap("Spiel starten", 2); names("Max", "Anna", "Ben"); tap("Weiter", 3); tap("Los geht", 2)
+film("film-wuerfeln", "Würfeln"); time.sleep(4); shot("feld")
+for label in ("Ich setze aus", "Gemacht", "Weiter"):
+    if film("film-feld-weg", label): break
+shot("brett-danach")
+half(False)
 say("crashes:", adb("logcat", "-d", "-b", "crash")[-3000:] or "none")
 say("js errors:", "\n".join(adb("logcat", "-d", "-s", "ReactNativeJS:W", "AndroidRuntime:E").splitlines()[-20:]))

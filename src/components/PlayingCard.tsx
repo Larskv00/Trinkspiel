@@ -56,7 +56,7 @@ export default function PlayingCard({ look, badge, length, children }: Props) {
         >
           {children(size, tight)}
         </ScrollView>
-        {!!badge && (
+        {!!badge && !tiny && (
           <View style={styles.badge}>
             <Txt font="bold" size={14} color={colors.ink}>
               {badge}
@@ -160,7 +160,11 @@ function useFittingSize(largest: number) {
   const [need, setNeed] = useState({ size: 0, height: 0 });
 
   const over = room > 0 && need.size === size && need.height > room + 1;
-  if (over && size > SMALLEST) setSize(Math.max(SMALLEST, Math.floor(size * 0.94)));
+  if (over && size > SMALLEST) {
+    // Half as large, text takes a quarter of the room. So few steps are enough, before anybody sees the card.
+    const guess = Math.ceil(size * Math.sqrt(room / need.height));
+    setSize(Math.max(SMALLEST, Math.min(guess, Math.floor(size * 0.94))));
+  }
   return {
     size,
     /** Not even the smallest text fits. */

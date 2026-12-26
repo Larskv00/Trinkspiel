@@ -99,6 +99,8 @@ export function GiveQuestion({ question, everyone, onAnswer }: QuestionProps<'gi
   const left = sips - totalOf(amounts);
   const inOneGo = sips === 1 || maxPlayers === 1;
   const level = useGlassLevel(left / sips);
+  /** With many people the card above needs the room more than the glass. */
+  const crowd = to.length > 8;
 
   const title = ask ?? (by ? `${by} verteilt ${sipsText(sips)}` : `${sipsText(sips)} verteilen`);
   const spread = minPlayers > 1 ? `, mindestens ${minPlayers} Personen` : '';
@@ -108,9 +110,9 @@ export function GiveQuestion({ question, everyone, onAnswer }: QuestionProps<'gi
       <View style={styles.pot}>
         {!inOneGo && (
           <View>
-            <BeerGlass height={84} level={level} />
+            <BeerGlass height={crowd ? 62 : 84} level={level} />
             <View style={styles.potNumber}>
-              <Outlined size={28}>{left}</Outlined>
+              <Outlined size={crowd ? 22 : 28}>{left}</Outlined>
             </View>
           </View>
         )}
