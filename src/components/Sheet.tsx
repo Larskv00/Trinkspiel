@@ -39,7 +39,7 @@ export default function Sheet({ title, onClose, children, footer }: Props) {
           styles.sheet,
           {
             paddingTop: insets.top + 10,
-            paddingBottom: Math.max(insets.bottom, 12),
+            paddingBottom: insets.bottom + 12,
             transform: [{ translateY: rise.interpolate({ inputRange: [0, 1], outputRange: [height * 0.5, 0] }) }],
           },
         ]}

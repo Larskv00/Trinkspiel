@@ -187,5 +187,8 @@ export function buildDeck(): Card[] {
     return { ...card, text: card.text.replace('{verb}', verb) };
   });
 
-  return shuffle(withLiveEventVerb);
+  // Only on the test branch: the cards with the most text, always in the same order.
+  const first = ['themenspiel-34', 'einzel-38', 'vote-17', 'vote-1', 'vote-0', 'vote-7'];
+  void shuffle;
+  return first.map((id) => withLiveEventVerb.find((card) => card.id === id)!);
 }

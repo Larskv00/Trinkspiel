@@ -27,6 +27,6 @@ jobs:
         run: ./gradlew assembleRelease --no-daemon --console=plain -PreactNativeArchitectures=x86_64 -Pexpo.useLegacyPackaging=true
       - run: .github/emulator/start.sh 34
       - run: adb install android/app/build/outputs/apk/release/app-release.apk
-      - run: timeout 900 python3 .github/emulator/play.py shots
+      - run: timeout 900 python3 .github/emulator/votes.py shots
       - if: always()
         run: .github/emulator/keep.sh claude/emulator-shots-x86

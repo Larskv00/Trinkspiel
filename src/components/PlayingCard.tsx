@@ -20,10 +20,17 @@ const SMALLEST = 15;
 
 export default function PlayingCard({ look, badge, length, children }: Props) {
   const [height, setHeight] = useState(0);
-  const { size, onRoom, onNeed } = useFittingSize(startSize(length));
-  const tight = height > 0 && height < 270;
-  /** With a big group on a small phone the text needs the room of the lettering, too. */
-  const tiny = height > 0 && height < 150;
+  /** What a card of this height had to give up, because not even the smallest text fitted. */
+  const [given, setGiven] = useState({ up: 0, height: 0 });
+  const { size, full, measureAgain, onRoom, onNeed } = useFittingSize(startSize(length));
+  /** With little room a card goes without its picture (1) and then without the lettering, too (2). */
+  const without = Math.max(shortage(height), height <= given.height ? given.up : 0);
+  if (full && without < 2) {
+    setGiven({ up: without + 1, height });
+    measureAgain();
+  }
+  const tight = without > 0;
+  const tiny = without > 1;
 
   return (
     <View style={styles.card} onLayout={(e) => setHeight(e.nativeEvent.layout.height)}>
@@ -40,8 +47,9 @@ export default function PlayingCard({ look, badge, length, children }: Props) {
           </View>
         )}
         <ScrollView
+          key={without}
           style={styles.body}
-          contentContainerStyle={[styles.content, tiny && styles.tightContent]}
+          contentContainerStyle={[styles.content, tight && styles.tightContent, tiny && styles.tinyContent]}
           showsVerticalScrollIndicator={size === SMALLEST}
           onLayout={(e) => onRoom(e.nativeEvent.layout.height)}
           onContentSizeChange={(_, need) => onNeed(need)}
@@ -131,6 +139,11 @@ export function CardBack() {
   );
 }
 
+function shortage(height: number) {
+  if (height === 0 || height >= 270) return 0;
+  return height < 150 ? 2 : 1;
+}
+
 function startSize(length: number) {
   if (length <= 55) return 29;
   if (length <= 110) return 26;
@@ -146,11 +159,13 @@ function useFittingSize(largest: number) {
   /** How tall the text is, and at which size that was measured. */
   const [need, setNeed] = useState({ size: 0, height: 0 });
 
-  if (room > 0 && need.size === size && need.height > room + 1 && size > SMALLEST) {
-    setSize(Math.max(SMALLEST, Math.floor(size * 0.94)));
-  }
+  const over = room > 0 && need.size === size && need.height > room + 1;
+  if (over && size > SMALLEST) setSize(Math.max(SMALLEST, Math.floor(size * 0.94)));
   return {
     size,
+    /** Not even the smallest text fits. */
+    full: over && size === SMALLEST,
+    measureAgain: () => setNeed({ size: 0, height: 0 }),
     onRoom: (height: number) => {
       if (height > room + 8) setSize(largest);
       setRoom(height);
@@ -180,7 +195,8 @@ const styles = StyleSheet.create({
   smallLettering: { width: 270, height: 62, bottom: -8 },
   body: { flexGrow: 1, flexShrink: 1 },
   content: { flexGrow: 1, justifyContent: 'center', paddingHorizontal: 18, paddingTop: 6, paddingBottom: 16 },
-  tightContent: { paddingHorizontal: 10, paddingBottom: 6 },
+  tightContent: { paddingTop: 3, paddingBottom: 10 },
+  tinyContent: { paddingHorizontal: 10, paddingTop: 6, paddingBottom: 6 },
   badge: {
     position: 'absolute',
     top: 10,

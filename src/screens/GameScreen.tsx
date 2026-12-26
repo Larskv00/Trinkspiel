@@ -78,7 +78,7 @@ function CardTable({ onExit }: { onExit: () => void }) {
 
   return (
     <TableTop>
-      <SafeAreaView style={styles.screen} edges={['top', 'left', 'right']}>
+      <SafeAreaView style={styles.screen} edges={EDGES}>
         <TopBar
           onBack={() => setSheet('deckel')}
           backLabel="Bierdeckel und Spielende"
@@ -135,6 +135,9 @@ function CardTable({ onExit }: { onExit: () => void }) {
     </TableTop>
   );
 }
+
+/** The dock keeps the distance at the bottom. `off` has to be said, browsers add an edge that is just missing. */
+const EDGES = { top: 'additive', left: 'additive', right: 'additive', bottom: 'off' } as const;
 
 const styles = StyleSheet.create({
   screen: { flex: 1 },
