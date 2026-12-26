@@ -1,0 +1,39 @@
+# Builds the browser version (for iPhones and everybody else) into the branch gh-pages.
+# GitHub shows it as a website once Settings > Pages > Branch is set to gh-pages.
+name: Browser-Version
+
+on:
+  push:
+    branches: [main]
+    paths-ignore: ["**.md", "docs/**", ".github/workflows/android.yml"]
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: web
+
+jobs:
+  web:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-node@v7
+        with:
+          node-version: 22
+          cache: npm
+      - run: npm ci
+      - run: node scripts/build-web.mjs "/${GITHUB_REPOSITORY#*/}"
+
+      # Only the newest version is kept, the history of built files would be of no use to anyone.
+      - name: Publish the pages
+        working-directory: dist
+        run: |
+          git init --quiet --initial-branch=gh-pages
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add --all
+          git commit --quiet --message "Browser-Version aus $GITHUB_SHA"
+          git push --quiet --force "https://x-access-token:${{ github.token }}@github.com/$GITHUB_REPOSITORY.git" gh-pages

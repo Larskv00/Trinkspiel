@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="de">
+  <head>
+    <meta charset="utf-8" />
+    <meta
+      name="viewport"
+      content="width=device-width, initial-scale=1, maximum-scale=1, viewport-fit=cover"
+    />
+    <title>%WEB_TITLE%</title>
+    <meta name="description" content="Trinkspiel mit Karten, Regeln und Drinkopoly." />
+    <!-- There are photos of friends in the game, so search engines should leave it out. -->
+    <meta name="robots" content="noindex" />
+    <meta name="theme-color" content="#1B0D16" />
+    <link rel="manifest" href="manifest.json" />
+    <!-- "Zum Home-Bildschirm" on iPhones -->
+    <link rel="apple-touch-icon" href="apple-touch-icon.png" />
+    <meta name="mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-title" content="%WEB_TITLE%" />
+    <meta name="apple-mobile-web-app-status-bar-style" content="black" />
+    <style id="expo-reset">
+      html,
+      body {
+        height: 100%;
+        overflow: hidden;
+        overscroll-behavior: none;
+        background: #1b0d16;
+      }
+      #root {
+        display: flex;
+        height: 100%;
+        flex: 1;
+      }
+    </style>
+    <style>
+      /* Holding a button pours sips, so the browser must not select text, zoom or open a menu. */
+      html {
+        touch-action: manipulation;
+        -webkit-tap-highlight-color: transparent;
+        -webkit-touch-callout: none;
+        -webkit-user-select: none;
+        user-select: none;
+      }
+      input {
+        -webkit-user-select: text;
+        user-select: text;
+      }
+      img {
+        pointer-events: none;
+      }
+    </style>
+    <script>
+      addEventListener('contextmenu', (event) => event.preventDefault());
+    </script>
+  </head>
+  <body>
+    <noscript>Bitte schalte JavaScript ein, damit das Spiel starten kann.</noscript>
+    <div id="root"></div>
+  </body>
+</html>
