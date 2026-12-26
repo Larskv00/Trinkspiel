@@ -61,9 +61,13 @@ export default function GameCard({ drawn, revealed, onReveal }: Props) {
         return (
           <View style={styles.stack}>
             <CardText segments={text} size={size} {...ink} />
-            <View style={styles.vote}>
-              <VoteSign tilt="-3deg">{card.optionA}</VoteSign>
-              <VoteSign tilt="3deg">{card.optionB}</VoteSign>
+            <View style={[styles.vote, tight && styles.tightVote]}>
+              <VoteSign size={size} tight={tight} lean={-1}>
+                {card.optionA}
+              </VoteSign>
+              <VoteSign size={size} tight={tight} lean={1}>
+                {card.optionB}
+              </VoteSign>
             </View>
           </View>
         );
@@ -112,10 +116,19 @@ export default function GameCard({ drawn, revealed, onReveal }: Props) {
   );
 }
 
-function VoteSign({ tilt, children }: { tilt: string; children?: string }) {
+type VoteSignProps = { size: number; tight: boolean; lean: -1 | 1; children?: string };
+
+/** One of two answers. Shrinks with the text, so both stay visible when many people play. */
+function VoteSign({ size, tight, lean, children }: VoteSignProps) {
   return (
-    <View style={[styles.sign, { transform: [{ rotate: tilt }] }]}>
-      <Txt font="bold" size={19} color={colors.ink} center>
+    <View
+      style={[
+        styles.sign,
+        tight && styles.tightSign,
+        { transform: [{ rotate: `${lean * (tight ? 1.2 : 3)}deg` }] },
+      ]}
+    >
+      <Txt font="bold" size={Math.min(19, size)} color={colors.ink} center>
         {children}
       </Txt>
     </View>
@@ -148,6 +161,7 @@ const styles = StyleSheet.create({
   shrink: { flexShrink: 1 },
   hint: { opacity: 0.85 },
   vote: { flexDirection: 'row', flexWrap: 'wrap', justifyContent: 'center', gap: 12, marginTop: 6 },
+  tightVote: { gap: 7, marginTop: 0 },
   sign: {
     backgroundColor: colors.amberLight,
     borderWidth: 4,
@@ -157,6 +171,7 @@ const styles = StyleSheet.create({
     paddingVertical: 7,
     maxWidth: '100%',
   },
+  tightSign: { borderWidth: 3, borderRadius: 11, paddingHorizontal: 11, paddingVertical: 3 },
   emoji: { includeFontPadding: true },
   solution: {
     alignSelf: 'center',
