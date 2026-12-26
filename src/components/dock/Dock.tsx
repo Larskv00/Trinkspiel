@@ -130,7 +130,8 @@ const styles = StyleSheet.create({
     paddingHorizontal: 2,
   },
   buttons: { flexDirection: 'row', flexWrap: 'wrap', justifyContent: 'center', gap: 10 },
-  button: { flexGrow: 1, flexBasis: '40%' },
+  /** Two of them share a row, except on very narrow screens. Three never do. */
+  button: { flexGrow: 1, flexBasis: 162 },
   single: { flexGrow: 0, flexBasis: 'auto', minWidth: 230, maxWidth: '100%' },
   links: {
     flexDirection: 'row',
