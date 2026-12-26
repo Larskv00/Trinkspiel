@@ -11,8 +11,8 @@ tools=$ANDROID_HOME/cmdline-tools/latest/bin
 $tools/sdkmanager --install emulator platform-tools "$image" | tail -1
 echo no | $tools/avdmanager create avd -n phone -k "$image" --force
 config=$ANDROID_AVD_HOME/phone.avd/config.ini
-sed -i '/hw.lcd/d;/hw.ramSize/d;/hw.keyboard/d;/hw.cpu.ncore/d;/disk.dataPartition/d' $config
-printf 'hw.lcd.width=1080\nhw.lcd.height=2340\nhw.lcd.density=480\nhw.ramSize=4096\nhw.keyboard=no\nhw.cpu.ncore=4\ndisk.dataPartition.size=4G\n' >> $config
+sed -i '/hw.lcd/d;/hw.ramSize/d;/hw.keyboard/d;/hw.cpu.ncore/d;/hw.mainKeys/d;/disk.dataPartition/d' $config
+printf 'hw.lcd.width=1080\nhw.lcd.height=2340\nhw.lcd.density=480\nhw.ramSize=4096\nhw.keyboard=no\nhw.mainKeys=no\nhw.cpu.ncore=4\ndisk.dataPartition.size=4G\n' >> $config
 nohup $ANDROID_HOME/emulator/emulator -avd phone -no-window -no-audio -no-boot-anim -no-snapshot -gpu swiftshader_indirect -camera-back none -camera-front none > /tmp/emulator.log 2>&1 &
 adb=$ANDROID_HOME/platform-tools/adb
 timeout 400 $adb wait-for-device shell 'while [ -z "$(getprop sys.boot_completed)" ]; do sleep 2; done'
