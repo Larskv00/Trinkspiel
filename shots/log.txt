@@ -1,0 +1,888 @@
+== 01-start (14s)
+   'Spielmodus' Button x50 y668 w260 h74
+   'Spielmodus' TextView x119 y690 w122 h31
+== 02-start-bewegt (22s)
+== 03-modi (29s)
+   'Zurück' Button x12 y31 w42 h42
+   'Tequila mit Bier mischen' TextView x63 y413 w233 h81
+   'Niveau: Dorfkinder' TextView x126 y477 w116 h31
+   'Stärke 3 von 5' ViewGroup x121 y501 w133 h39
+   'Entspannter Abend' TextView x78 y429 w208 h46
+   'Niveau: Flashclub' TextView x123 y463 w112 h28
+   'Stärke 2 von 5' ViewGroup x109 y488 w137 h36
+   'Cordes Modus' TextView x108 y427 w150 h34
+   'Niveau: sogenannte Kinderverarsche' TextView x66 y457 w236 h27
+   'Stärke 1 von 5' ViewGroup x115 y486 w142 h30
+   'Vorheriger Modus' Button x69 y614 w42 h42
+   'Nächster Modus' Button x249 y614 w42 h42
+   'Spiel starten' Button x45 y668 w270 h74
+   'Spiel starten' TextView x112 y690 w135 h31
+== 04-modi-bewegt (36s)
+== 05-spieler-leer (42s)
+   'Zurück' Button x12 y38 w42 h42
+   'Name eingeben' EditText x18 y102 w256 h58
+   'Hinzufügen' Button x284 y102 w58 h58
+   'Wer trinkt mit? Mindestens zwei.' TextView x0 y168 w360 h22
+   'Weiter' Button x50 y668 w260 h74
+   'Weiter' TextView x145 y690 w70 h31
+== 06-tastatur (54s)
+   'Zurück' Button x12 y38 w42 h42
+   'Anna' EditText x18 y102 w256 h58
+   'Hinzufügen' Button x284 y102 w58 h58
+   'Einer fehlt noch.' TextView x0 y168 w360 h22
+   'Max entfernen' Button x198 y198 w30 h30
+   'Max' TextView x164 y283 w31 h22
+   'Weiter' Button x50 y393 w260 h74
+   'Weiter' TextView x145 y415 w70 h31
+== 07-spieler-voll (82s)
+   'Zurück' Button x12 y38 w42 h42
+   'Name eingeben' EditText x18 y102 w256 h58
+   'Hinzufügen' Button x284 y102 w58 h58
+   'Max entfernen' Button x84 y242 w30 h30
+   'Anna entfernen' Button x198 y242 w30 h30
+   'Ben entfernen' Button x312 y242 w30 h30
+   'Max' TextView x50 y327 w31 h22
+   'Anna' TextView x161 y327 w38 h22
+   'Ben' TextView x280 y327 w28 h22
+   'Lisa entfernen' Button x84 y359 w30 h30
+   'Tim entfernen' Button x198 y359 w30 h30
+   'Tom entfernen' Button x312 y359 w30 h30
+   'Lisa' TextView x51 y444 w30 h22
+   'Tim' TextView x166 y444 w27 h22
+   'Tom' TextView x279 y444 w30 h22
+   'Kathi entfernen' Button x141 y476 w30 h30
+   'Jan entfernen' Button x255 y476 w30 h30
+   'Kathi' TextView x103 y561 w40 h22
+   'Jan' TextView x224 y561 w26 h22
+   'Weiter, mit 8 Leuten' Button x50 y644 w260 h74
+   'mit 8 Leuten' TextView x142 y687 w75 h18
+   'Weiter' TextView x145 y657 w70 h31
+== 08-karte-1 (89s)
+   'Bierdeckel und Spielende' Button x12 y31 w42 h42
+   'Karte 1' TextView x142 y41 w54 h22
+   'Bierdeckel: 0 Schlücke, 0 Shots, 0 Gläser auf ex' Button x283 y31 w65 h42
+   '0' TextView x323 y41 w10 h23
+   'Themenspiel: Filme von Statham  Reihum nennt jeder ein Beisp' TextView x40 y254 w280 h154
+   'Wer ist raus?' TextView x20 y454 w320 h26
+   'trinkt 7269316528754825000 Schlücke' TextView x20 y481 w320 h19
+   'Max' Button x13 y512 w82 h92
+   'Max' TextView x41 y582 w25 h18
+   'Anna' Button x97 y512 w82 h92
+   'Anna' TextView x122 y582 w31 h18
+   'Ben' Button x181 y512 w82 h92
+   'Ben' TextView x210 y582 w23 h18
+   'Lisa' Button x265 y512 w82 h92
+   'Lisa' TextView x294 y582 w25 h18
+   'Tim' Button x13 y608 w82 h92
+   'Tim' TextView x43 y678 w22 h18
+   'Tom' Button x97 y608 w82 h92
+   'Tom' TextView x126 y678 w25 h18
+   'Kathi' Button x181 y608 w82 h92
+   'Kathi' TextView x206 y678 w32 h18
+   'Jan' Button x265 y608 w82 h92
+   'Jan' TextView x295 y678 w21 h18
+   'Skip (×5 Schlücke)' Button x120 y731 w120 h19
+   'Skip (×5 Schlücke)' TextView x120 y731 w120 h19
+== 09-karte-1-bewegt (95s)
+  not found: Niemand trinkt
+== 10-karte-2 (104s)
+   'Bierdeckel und Spielende' Button x12 y31 w42 h42
+   'Karte 1' TextView x142 y41 w54 h22
+   'Bierdeckel: 0 Schlücke, 0 Shots, 0 Gläser auf ex' Button x283 y31 w65 h42
+   '0' TextView x323 y41 w10 h23
+   'Themenspiel: Filme von Statham  Reihum nennt jeder ein Beisp' TextView x40 y254 w280 h154
+   'Wer ist raus?' TextView x20 y454 w320 h26
+   'trinkt 7269316528754825000 Schlücke' TextView x20 y481 w320 h19
+   'Max' Button x13 y512 w82 h92
+   'Max' TextView x41 y582 w25 h18
+   'Anna' Button x97 y512 w82 h92
+   'Anna' TextView x122 y582 w31 h18
+   'Ben' Button x181 y512 w82 h92
+   'Ben' TextView x210 y582 w23 h18
+   'Lisa' Button x265 y512 w82 h92
+   'Lisa' TextView x294 y582 w25 h18
+   'Tim' Button x13 y608 w82 h92
+   'Tim' TextView x43 y678 w22 h18
+   'Tom' Button x97 y608 w82 h92
+   'Tom' TextView x126 y678 w25 h18
+   'Kathi' Button x181 y608 w82 h92
+   'Kathi' TextView x206 y678 w32 h18
+   'Jan' Button x265 y608 w82 h92
+   'Jan' TextView x295 y678 w21 h18
+   'Skip (×5 Schlücke)' Button x120 y731 w120 h19
+   'Skip (×5 Schlücke)' TextView x120 y731 w120 h19
+  not found: Niemand trinkt
+== 11-karte-3 (113s)
+   'Bierdeckel und Spielende' Button x12 y31 w42 h42
+   'Karte 1' TextView x142 y41 w54 h22
+   'Bierdeckel: 0 Schlücke, 0 Shots, 0 Gläser auf ex' Button x283 y31 w65 h42
+   '0' TextView x323 y41 w10 h23
+   'Themenspiel: Filme von Statham  Reihum nennt jeder ein Beisp' TextView x40 y254 w280 h154
+   'Wer ist raus?' TextView x20 y454 w320 h26
+   'trinkt 7269316528754825000 Schlücke' TextView x20 y481 w320 h19
+   'Max' Button x13 y512 w82 h92
+   'Max' TextView x41 y582 w25 h18
+   'Anna' Button x97 y512 w82 h92
+   'Anna' TextView x122 y582 w31 h18
+   'Ben' Button x181 y512 w82 h92
+   'Ben' TextView x210 y582 w23 h18
+   'Lisa' Button x265 y512 w82 h92
+   'Lisa' TextView x294 y582 w25 h18
+   'Tim' Button x13 y608 w82 h92
+   'Tim' TextView x43 y678 w22 h18
+   'Tom' Button x97 y608 w82 h92
+   'Tom' TextView x126 y678 w25 h18
+   'Kathi' Button x181 y608 w82 h92
+   'Kathi' TextView x206 y678 w32 h18
+   'Jan' Button x265 y608 w82 h92
+   'Jan' TextView x295 y678 w21 h18
+   'Skip (×5 Schlücke)' Button x120 y731 w120 h19
+   'Skip (×5 Schlücke)' TextView x120 y731 w120 h19
+  not found: Niemand trinkt
+== 12-karte-4 (123s)
+   'Bierdeckel und Spielende' Button x12 y31 w42 h42
+   'Karte 1' TextView x142 y41 w54 h22
+   'Bierdeckel: 0 Schlücke, 0 Shots, 0 Gläser auf ex' Button x283 y31 w65 h42
+   '0' TextView x323 y41 w10 h23
+   'Themenspiel: Filme von Statham  Reihum nennt jeder ein Beisp' TextView x40 y254 w280 h154
+   'Wer ist raus?' TextView x20 y454 w320 h26
+   'trinkt 7269316528754825000 Schlücke' TextView x20 y481 w320 h19
+   'Max' Button x13 y512 w82 h92
+   'Max' TextView x41 y582 w25 h18
+   'Anna' Button x97 y512 w82 h92
+   'Anna' TextView x122 y582 w31 h18
+   'Ben' Button x181 y512 w82 h92
+   'Ben' TextView x210 y582 w23 h18
+   'Lisa' Button x265 y512 w82 h92
+   'Lisa' TextView x294 y582 w25 h18
+   'Tim' Button x13 y608 w82 h92
+   'Tim' TextView x43 y678 w22 h18
+   'Tom' Button x97 y608 w82 h92
+   'Tom' TextView x126 y678 w25 h18
+   'Kathi' Button x181 y608 w82 h92
+   'Kathi' TextView x206 y678 w32 h18
+   'Jan' Button x265 y608 w82 h92
+   'Jan' TextView x295 y678 w21 h18
+   'Skip (×5 Schlücke)' Button x120 y731 w120 h19
+   'Skip (×5 Schlücke)' TextView x120 y731 w120 h19
+  not found: Niemand trinkt
+== 13-karte-5 (133s)
+   'Bierdeckel und Spielende' Button x12 y31 w42 h42
+   'Karte 1' TextView x142 y41 w54 h22
+   'Bierdeckel: 0 Schlücke, 0 Shots, 0 Gläser auf ex' Button x283 y31 w65 h42
+   '0' TextView x323 y41 w10 h23
+   'Themenspiel: Filme von Statham  Reihum nennt jeder ein Beisp' TextView x40 y254 w280 h154
+   'Wer ist raus?' TextView x20 y454 w320 h26
+   'trinkt 7269316528754825000 Schlücke' TextView x20 y481 w320 h19
+   'Max' Button x13 y512 w82 h92
+   'Max' TextView x41 y582 w25 h18
+   'Anna' Button x97 y512 w82 h92
+   'Anna' TextView x122 y582 w31 h18
+   'Ben' Button x181 y512 w82 h92
+   'Ben' TextView x210 y582 w23 h18
+   'Lisa' Button x265 y512 w82 h92
+   'Lisa' TextView x294 y582 w25 h18
+   'Tim' Button x13 y608 w82 h92
+   'Tim' TextView x43 y678 w22 h18
+   'Tom' Button x97 y608 w82 h92
+   'Tom' TextView x126 y678 w25 h18
+   'Kathi' Button x181 y608 w82 h92
+   'Kathi' TextView x206 y678 w32 h18
+   'Jan' Button x265 y608 w82 h92
+   'Jan' TextView x295 y678 w21 h18
+   'Skip (×5 Schlücke)' Button x120 y731 w120 h19
+   'Skip (×5 Schlücke)' TextView x120 y731 w120 h19
+  not found: Niemand trinkt
+== 14-karte-6 (142s)
+   'Bierdeckel und Spielende' Button x12 y31 w42 h42
+   'Karte 1' TextView x142 y41 w54 h22
+   'Bierdeckel: 0 Schlücke, 0 Shots, 0 Gläser auf ex' Button x283 y31 w65 h42
+   '0' TextView x323 y41 w10 h23
+   'Themenspiel: Filme von Statham  Reihum nennt jeder ein Beisp' TextView x40 y254 w280 h154
+   'Wer ist raus?' TextView x20 y454 w320 h26
+   'trinkt 7269316528754825000 Schlücke' TextView x20 y481 w320 h19
+   'Max' Button x13 y512 w82 h92
+   'Max' TextView x41 y582 w25 h18
+   'Anna' Button x97 y512 w82 h92
+   'Anna' TextView x122 y582 w31 h18
+   'Ben' Button x181 y512 w82 h92
+   'Ben' TextView x210 y582 w23 h18
+   'Lisa' Button x265 y512 w82 h92
+   'Lisa' TextView x294 y582 w25 h18
+   'Tim' Button x13 y608 w82 h92
+   'Tim' TextView x43 y678 w22 h18
+   'Tom' Button x97 y608 w82 h92
+   'Tom' TextView x126 y678 w25 h18
+   'Kathi' Button x181 y608 w82 h92
+   'Kathi' TextView x206 y678 w32 h18
+   'Jan' Button x265 y608 w82 h92
+   'Jan' TextView x295 y678 w21 h18
+   'Skip (×5 Schlücke)' Button x120 y731 w120 h19
+   'Skip (×5 Schlücke)' TextView x120 y731 w120 h19
+  not found: Niemand trinkt
+== 15-karte-7 (152s)
+   'Bierdeckel und Spielende' Button x12 y31 w42 h42
+   'Karte 1' TextView x142 y41 w54 h22
+   'Bierdeckel: 0 Schlücke, 0 Shots, 0 Gläser auf ex' Button x283 y31 w65 h42
+   '0' TextView x323 y41 w10 h23
+   'Themenspiel: Filme von Statham  Reihum nennt jeder ein Beisp' TextView x40 y254 w280 h154
+   'Wer ist raus?' TextView x20 y454 w320 h26
+   'trinkt 7269316528754825000 Schlücke' TextView x20 y481 w320 h19
+   'Max' Button x13 y512 w82 h92
+   'Max' TextView x41 y582 w25 h18
+   'Anna' Button x97 y512 w82 h92
+   'Anna' TextView x122 y582 w31 h18
+   'Ben' Button x181 y512 w82 h92
+   'Ben' TextView x210 y582 w23 h18
+   'Lisa' Button x265 y512 w82 h92
+   'Lisa' TextView x294 y582 w25 h18
+   'Tim' Button x13 y608 w82 h92
+   'Tim' TextView x43 y678 w22 h18
+   'Tom' Button x97 y608 w82 h92
+   'Tom' TextView x126 y678 w25 h18
+   'Kathi' Button x181 y608 w82 h92
+   'Kathi' TextView x206 y678 w32 h18
+   'Jan' Button x265 y608 w82 h92
+   'Jan' TextView x295 y678 w21 h18
+   'Skip (×5 Schlücke)' Button x120 y731 w120 h19
+   'Skip (×5 Schlücke)' TextView x120 y731 w120 h19
+  not found: Niemand trinkt
+== 16-karte-8 (162s)
+   'Bierdeckel und Spielende' Button x12 y31 w42 h42
+   'Karte 1' TextView x142 y41 w54 h22
+   'Bierdeckel: 0 Schlücke, 0 Shots, 0 Gläser auf ex' Button x283 y31 w65 h42
+   '0' TextView x323 y41 w10 h23
+   'Themenspiel: Filme von Statham  Reihum nennt jeder ein Beisp' TextView x40 y254 w280 h154
+   'Wer ist raus?' TextView x20 y454 w320 h26
+   'trinkt 7269316528754825000 Schlücke' TextView x20 y481 w320 h19
+   'Max' Button x13 y512 w82 h92
+   'Max' TextView x41 y582 w25 h18
+   'Anna' Button x97 y512 w82 h92
+   'Anna' TextView x122 y582 w31 h18
+   'Ben' Button x181 y512 w82 h92
+   'Ben' TextView x210 y582 w23 h18
+   'Lisa' Button x265 y512 w82 h92
+   'Lisa' TextView x294 y582 w25 h18
+   'Tim' Button x13 y608 w82 h92
+   'Tim' TextView x43 y678 w22 h18
+   'Tom' Button x97 y608 w82 h92
+   'Tom' TextView x126 y678 w25 h18
+   'Kathi' Button x181 y608 w82 h92
+   'Kathi' TextView x206 y678 w32 h18
+   'Jan' Button x265 y608 w82 h92
+   'Jan' TextView x295 y678 w21 h18
+   'Skip (×5 Schlücke)' Button x120 y731 w120 h19
+   'Skip (×5 Schlücke)' TextView x120 y731 w120 h19
+  not found: Niemand trinkt
+== 17-karte-9 (172s)
+   'Bierdeckel und Spielende' Button x12 y31 w42 h42
+   'Karte 1' TextView x142 y41 w54 h22
+   'Bierdeckel: 0 Schlücke, 0 Shots, 0 Gläser auf ex' Button x283 y31 w65 h42
+   '0' TextView x323 y41 w10 h23
+   'Themenspiel: Filme von Statham  Reihum nennt jeder ein Beisp' TextView x40 y254 w280 h154
+   'Wer ist raus?' TextView x20 y454 w320 h26
+   'trinkt 7269316528754825000 Schlücke' TextView x20 y481 w320 h19
+   'Max' Button x13 y512 w82 h92
+   'Max' TextView x41 y582 w25 h18
+   'Anna' Button x97 y512 w82 h92
+   'Anna' TextView x122 y582 w31 h18
+   'Ben' Button x181 y512 w82 h92
+   'Ben' TextView x210 y582 w23 h18
+   'Lisa' Button x265 y512 w82 h92
+   'Lisa' TextView x294 y582 w25 h18
+   'Tim' Button x13 y608 w82 h92
+   'Tim' TextView x43 y678 w22 h18
+   'Tom' Button x97 y608 w82 h92
+   'Tom' TextView x126 y678 w25 h18
+   'Kathi' Button x181 y608 w82 h92
+   'Kathi' TextView x206 y678 w32 h18
+   'Jan' Button x265 y608 w82 h92
+   'Jan' TextView x295 y678 w21 h18
+   'Skip (×5 Schlücke)' Button x120 y731 w120 h19
+   'Skip (×5 Schlücke)' TextView x120 y731 w120 h19
+  not found: Niemand trinkt
+== 18-bierdeckel (186s)
+   'Schließen' ViewGroup x0 y0 w360 h780
+   'Bierdeckel und Spielende' Button x12 y31 w42 h42
+   'Karte 1' TextView x142 y41 w54 h22
+   'Bierdeckel: 0 Schlücke, 0 Shots, 0 Gläser auf ex' Button x283 y31 w65 h42
+   '0' TextView x323 y41 w10 h23
+   'Themenspiel: Filme von Statham  Reihum nennt jeder ein Beisp' TextView x40 y254 w280 h154
+   'Wer ist raus?' TextView x20 y454 w320 h26
+   'trinkt 7269316528754825000 Schlücke' TextView x20 y481 w320 h19
+   'Max' Button x13 y512 w82 h92
+   'Max' TextView x41 y582 w25 h18
+   'Anna' Button x97 y512 w82 h92
+   'Anna' TextView x122 y582 w31 h18
+   'Ben' Button x181 y512 w82 h92
+   'Ben' TextView x210 y582 w23 h18
+   'Lisa' Button x265 y512 w82 h92
+   'Lisa' TextView x294 y582 w25 h18
+   'Tim' Button x13 y608 w82 h92
+   'Tim' TextView x43 y678 w22 h18
+   'Tom' Button x97 y608 w82 h92
+   'Tom' TextView x126 y678 w25 h18
+   'Kathi' Button x181 y608 w82 h92
+   'Kathi' TextView x206 y678 w32 h18
+   'Jan' Button x265 y608 w82 h92
+   'Jan' TextView x295 y678 w21 h18
+   'Skip (×5 Schlücke)' Button x120 y731 w120 h19
+   'Skip (×5 Schlücke)' TextView x120 y731 w120 h19
+   'Max: 0 Schlücke, 0 Shots, 0 Gläser auf ex' ViewGroup x14 y176 w103 h117
+   'Schlücke' TextView x44 y236 w43 h10
+   '0' TextView x58 y208 w15 h31
+   'Max' TextView x66 y272 w26 h18
+   'Anna: 0 Schlücke, 0 Shots, 0 Gläser auf ex' ViewGroup x129 y176 w103 h117
+   'Schlücke' TextView x159 y236 w43 h10
+   '0' TextView x172 y208 w15 h31
+   'Anna' TextView x178 y272 w32 h18
+   'Ben: 0 Schlücke, 0 Shots, 0 Gläser auf ex' ViewGroup x243 y176 w103 h117
+   'Schlücke' TextView x273 y236 w43 h10
+   '0' TextView x287 y208 w15 h31
+   'Ben' TextView x297 y272 w23 h18
+   'Lisa: 0 Schlücke, 0 Shots, 0 Gläser auf ex' ViewGroup x14 y311 w103 h117
+   'Schlücke' TextView x44 y372 w43 h10
+   '0' TextView x58 y343 w15 h31
+   'Lisa' TextView x66 y407 w25 h18
+   'Tim: 0 Schlücke, 0 Shots, 0 Gläser auf ex' ViewGroup x129 y311 w103 h117
+   'Schlücke' TextView x159 y372 w43 h10
+   '0' TextView x172 y343 w15 h31
+   'Tim' TextView x182 y407 w23 h18
+   'Tom: 0 Schlücke, 0 Shots, 0 Gläser auf ex' ViewGroup x243 y311 w103 h117
+   'Schlücke' TextView x273 y372 w43 h10
+   '0' TextView x287 y343 w15 h31
+   'Tom' TextView x296 y407 w25 h18
+   'Kathi: 0 Schlücke, 0 Shots, 0 Gläser auf ex' ViewGroup x71 y447 w103 h117
+   'Schlücke' TextView x101 y507 w43 h10
+   '0' TextView x115 y478 w15 h31
+   'Kathi' TextView x120 y542 w33 h18
+   'Jan: 0 Schlücke, 0 Shots, 0 Gläser auf ex' ViewGroup x186 y447 w103 h117
+   'Schlücke' TextView x216 y507 w43 h10
+   '0' TextView x230 y478 w15 h31
+   'Jan' TextView x240 y542 w22 h18
+   'Verzählt? Deckel antippen und ändern.' TextView x14 y582 w332 h18
+   'Spiel beenden' Button x12 y684 w163 h72
+   'Spiel beenden' TextView x36 y694 w115 h52
+   'Weiter spielen' Button x185 y684 w163 h72
+   'Weiter spielen' TextView x209 y694 w115 h52
+== 19-deckel-aendern (192s)
+   'Schließen' ViewGroup x0 y0 w360 h780
+   'Bierdeckel und Spielende' Button x12 y31 w42 h42
+   'Karte 1' TextView x142 y41 w54 h22
+   'Bierdeckel: 0 Schlücke, 0 Shots, 0 Gläser auf ex' Button x283 y31 w65 h42
+   '0' TextView x323 y41 w10 h23
+   'Themenspiel: Filme von Statham  Reihum nennt jeder ein Beisp' TextView x40 y254 w280 h154
+   'Wer ist raus?' TextView x20 y454 w320 h26
+   'trinkt 7269316528754825000 Schlücke' TextView x20 y481 w320 h19
+   'Max' Button x13 y512 w82 h92
+   'Max' TextView x41 y582 w25 h18
+   'Anna' Button x97 y512 w82 h92
+   'Anna' TextView x122 y582 w31 h18
+   'Ben' Button x181 y512 w82 h92
+   'Ben' TextView x210 y582 w23 h18
+   'Lisa' Button x265 y512 w82 h92
+   'Lisa' TextView x294 y582 w25 h18
+   'Tim' Button x13 y608 w82 h92
+   'Tim' TextView x43 y678 w22 h18
+   'Tom' Button x97 y608 w82 h92
+   'Tom' TextView x126 y678 w25 h18
+   'Kathi' Button x181 y608 w82 h92
+   'Kathi' TextView x206 y678 w32 h18
+   'Jan' Button x265 y608 w82 h92
+   'Jan' TextView x295 y678 w21 h18
+   'Skip (×5 Schlücke)' Button x120 y731 w120 h19
+   'Skip (×5 Schlücke)' TextView x120 y731 w120 h19
+   'Max: 0 Schlücke, 0 Shots, 0 Gläser auf ex' ViewGroup x74 y164 w212 h253
+   'Schlücke' TextView x148 y288 w63 h21
+   '0' TextView x164 y229 w32 h64
+   'Max' TextView x190 y380 w31 h22
+   'Schlücke' TextView x32 y461 w126 h23
+   'Weniger' Button x168 y450 w46 h46
+   '−' TextView x184 y459 w14 h29
+   '0' TextView x224 y456 w48 h34
+   'Mehr' Button x282 y450 w46 h46
+   '+' TextView x298 y459 w14 h29
+   'Gläser auf ex' TextView x32 y515 w126 h23
+   'Weniger' Button x168 y504 w46 h46
+   '−' TextView x184 y513 w14 h29
+   '0' TextView x224 y510 w48 h34
+   'Mehr' Button x282 y504 w46 h46
+   '+' TextView x298 y513 w14 h29
+   'Shots' TextView x32 y569 w126 h23
+   'Weniger' Button x168 y558 w46 h46
+   '−' TextView x184 y567 w14 h29
+   '0' TextView x224 y564 w48 h34
+   'Mehr' Button x282 y558 w46 h46
+   '+' TextView x298 y567 w14 h29
+   'Fertig' Button x70 y694 w220 h62
+   'Fertig' TextView x153 y712 w53 h26
+== 20-nach-dem-spiel (202s)
+   'Spielmodus' Button x50 y668 w260 h74
+   'Spielmodus' TextView x119 y690 w122 h31
+== 21-modus-drinkopoly (220s)
+   'Zurück' Button x12 y31 w42 h42
+   'Entspannter Abend' TextView x79 y429 w201 h51
+   'Niveau: Flashclub' TextView x128 y464 w109 h31
+   'Stärke 2 von 5' ViewGroup x119 y487 w133 h39
+   'Cordes Modus' TextView x109 y431 w145 h40
+   'Niveau: sogenannte Kinderverarsche' TextView x66 y458 w227 h38
+   'Stärke 1 von 5' ViewGroup x109 y488 w137 h36
+   'Drinkopoly' TextView x124 y444 w120 h33
+   'Brettspiel' TextView x153 y476 w64 h21
+   'Vorheriger Modus' Button x69 y614 w42 h42
+   'Nächster Modus' Button x249 y614 w42 h42
+   'Spiel starten' Button x45 y668 w270 h74
+   'Spiel starten' TextView x112 y690 w135 h31
+== 22-brett-intro (245s)
+   'Schließen' ViewGroup x0 y0 w360 h780
+   'Feld 21: STRIPTEASE BAR' ViewGroup x14 y224 w47 h47
+   'Feld 22: Trinke einen Schluck' ViewGroup x61 y224 w26 h47
+   'Feld 23: Trinke einen Kurzen und gehe 2 Felder zurück' ViewGroup x88 y224 w26 h47
+   'Feld 24: KARTE' ViewGroup x114 y224 w26 h47
+   'Feld 25: Mit 1, 3 oder 5 darfst du weiter' ViewGroup x140 y224 w27 h47
+   'Feld 26: Du musst austrinken' ViewGroup x167 y224 w26 h47
+   'Feld 27: Wähle, wer mit dir 2 Schlücke trinkt' ViewGroup x193 y224 w26 h47
+   'Feld 28: Gehe 3 Felder zurück' ViewGroup x220 y224 w26 h47
+   'Feld 29: KARTE' ViewGroup x246 y224 w27 h47
+   'Feld 30: Der Letzte trinkt 2 Schlücke' ViewGroup x273 y224 w26 h47
+   'Feld 31: AUSNÜCHTERUNG' ViewGroup x299 y224 w47 h47
+   'Feld 20: Der Letzte trinkt 2 Schlücke' ViewGroup x14 y271 w47 h26
+   'Feld 32: Gehe zurück in die Striptease Bar' ViewGroup x299 y271 w47 h24
+   'Feld 19: Alle außer dir trinken' ViewGroup x14 y298 w47 h26
+   'Feld 33: Alle in Jeans trinken' ViewGroup x299 y295 w47 h24
+   'Feld 18: KARTE' ViewGroup x14 y324 w47 h26
+   'Feld 34: Alle außer dir trinken einen Kurzen' ViewGroup x299 y319 w47 h24
+   'Feld 17: Beide Nachbarn trinken einen Kurzen' ViewGroup x14 y350 w47 h27
+   'Feld 35: KARTE' ViewGroup x299 y343 w47 h24
+   'Feld 16: Der Jüngste trinkt einen Schluck' ViewGroup x14 y377 w47 h26
+   'Feld 36: Jeder würfelt, wer mit der höchsten Zahl trinkt zwe' ViewGroup x299 y366 w47 h24
+   'Feld 15: Trinke einen Kurzen' ViewGroup x14 y403 w47 h26
+   'THEKE – alle trinken' TextView x110 y389 w87 h12
+   'Feld 37: KARTE' ViewGroup x299 y390 w47 h24
+   'Feld 14: KARTE' ViewGroup x14 y430 w47 h26
+   'STRIPTEASE – 2 Kurze oder ausziehen' TextView x110 y414 w159 h13
+   'Feld 38: Der Erste und der Letzte stoßen an' ViewGroup x299 y414 w47 h24
+   'AUSNÜCHTERUNG – 1 Runde aussetzen' TextView x110 y440 w167 h13
+   'Feld 13: Tausche deine Figur mit dem rechten Nachbarn' ViewGroup x14 y456 w47 h27
+   'Feld 39: Tausche deine Spielfigur mit dem Letzten' ViewGroup x299 y438 w47 h24
+   'Feld 12: Trinke einen Schluck' ViewGroup x14 y483 w47 h26
+   'Feld 40: Gehe 5 Felder zurück' ViewGroup x299 y461 w47 h24
+   'Feld 41: Steh auf und trinke dein Getränk aus' ViewGroup x299 y485 w47 h24
+   'Feld 11: THEKE' ViewGroup x14 y509 w47 h47
+   'Feld 10: Trinke mit beiden Nachbarn 3 Schlücke' ViewGroup x61 y509 w24 h47
+   'Feld 9: Zurück auf Start' ViewGroup x85 y509 w24 h47
+   'Feld 8: KARTE' ViewGroup x109 y509 w24 h47
+   'Feld 7: Wähle, wer mit dir einen Kurzen trinkt' ViewGroup x133 y509 w24 h47
+   'Feld 6: Gehe 3 Felder zurück' ViewGroup x156 y509 w24 h47
+   'Feld 5: Trinke einen Schluck und würfle noch einmal' ViewGroup x180 y509 w24 h47
+   'Feld 4: Keiner trinkt' ViewGroup x204 y509 w24 h47
+   'Feld 3: KARTE' ViewGroup x228 y509 w24 h47
+   'Feld 2: Trinke einen Kurzen' ViewGroup x251 y509 w24 h47
+   'Feld 1: Trinke einen Schluck' ViewGroup x275 y509 w24 h47
+   'Feld 0: START / ZIEL' ViewGroup x299 y509 w47 h47
+   'Reihum würfeln, auf dem Feld landen, Aufgabe erledigen oder ' TextView x38 y295 w284 h184
+   "Los geht's (18+)" Button x53 y682 w255 h74
+   "Los geht's (18+)" TextView x97 y704 w167 h31
+   'Bierdeckel und Spielende' Button x12 y31 w42 h42
+   'Auswertung' Button x183 y31 w42 h42
+   'Einstellungen' Button x233 y31 w42 h42
+   'Bierdeckel: 0 Schlücke, 0 Shots, 0 Gläser auf ex' Button x283 y31 w65 h42
+   '0' TextView x323 y41 w10 h23
+   'Max ist dran' TextView x126 y123 w148 h36
+   'Würfeln' Button x55 y640 w250 h74
+   'Würfeln' TextView x137 y662 w86 h31
+== 23-brett (251s)
+   'Feld 21: STRIPTEASE BAR' ViewGroup x14 y224 w47 h47
+   'Feld 22: Trinke einen Schluck' ViewGroup x61 y224 w26 h47
+   'Feld 23: Trinke einen Kurzen und gehe 2 Felder zurück' ViewGroup x88 y224 w26 h47
+   'Feld 24: KARTE' ViewGroup x114 y224 w26 h47
+   'Feld 25: Mit 1, 3 oder 5 darfst du weiter' ViewGroup x140 y224 w27 h47
+   'Feld 26: Du musst austrinken' ViewGroup x167 y224 w26 h47
+   'Feld 27: Wähle, wer mit dir 2 Schlücke trinkt' ViewGroup x193 y224 w26 h47
+   'Feld 28: Gehe 3 Felder zurück' ViewGroup x220 y224 w26 h47
+   'Feld 29: KARTE' ViewGroup x246 y224 w27 h47
+   'Feld 30: Der Letzte trinkt 2 Schlücke' ViewGroup x273 y224 w26 h47
+   'Feld 31: AUSNÜCHTERUNG' ViewGroup x299 y224 w47 h47
+   'Feld 20: Der Letzte trinkt 2 Schlücke' ViewGroup x14 y271 w47 h26
+   'Feld 32: Gehe zurück in die Striptease Bar' ViewGroup x299 y271 w47 h24
+   'Feld 19: Alle außer dir trinken' ViewGroup x14 y298 w47 h26
+   'Feld 33: Alle in Jeans trinken' ViewGroup x299 y295 w47 h24
+   'Feld 18: KARTE' ViewGroup x14 y324 w47 h26
+   'Feld 34: Alle außer dir trinken einen Kurzen' ViewGroup x299 y319 w47 h24
+   'Feld 17: Beide Nachbarn trinken einen Kurzen' ViewGroup x14 y350 w47 h27
+   'Feld 35: KARTE' ViewGroup x299 y343 w47 h24
+   'Feld 16: Der Jüngste trinkt einen Schluck' ViewGroup x14 y377 w47 h26
+   'Feld 36: Jeder würfelt, wer mit der höchsten Zahl trinkt zwe' ViewGroup x299 y366 w47 h24
+   'Feld 15: Trinke einen Kurzen' ViewGroup x14 y403 w47 h26
+   'THEKE – alle trinken' TextView x110 y389 w87 h12
+   'Feld 37: KARTE' ViewGroup x299 y390 w47 h24
+   'Feld 14: KARTE' ViewGroup x14 y430 w47 h26
+   'STRIPTEASE – 2 Kurze oder ausziehen' TextView x110 y414 w159 h13
+   'Feld 38: Der Erste und der Letzte stoßen an' ViewGroup x299 y414 w47 h24
+   'AUSNÜCHTERUNG – 1 Runde aussetzen' TextView x110 y440 w167 h13
+   'Feld 13: Tausche deine Figur mit dem rechten Nachbarn' ViewGroup x14 y456 w47 h27
+   'Feld 39: Tausche deine Spielfigur mit dem Letzten' ViewGroup x299 y438 w47 h24
+   'Feld 12: Trinke einen Schluck' ViewGroup x14 y483 w47 h26
+   'Feld 40: Gehe 5 Felder zurück' ViewGroup x299 y461 w47 h24
+   'Feld 41: Steh auf und trinke dein Getränk aus' ViewGroup x299 y485 w47 h24
+   'Feld 11: THEKE' ViewGroup x14 y509 w47 h47
+   'Feld 10: Trinke mit beiden Nachbarn 3 Schlücke' ViewGroup x61 y509 w24 h47
+   'Feld 9: Zurück auf Start' ViewGroup x85 y509 w24 h47
+   'Feld 8: KARTE' ViewGroup x109 y509 w24 h47
+   'Feld 7: Wähle, wer mit dir einen Kurzen trinkt' ViewGroup x133 y509 w24 h47
+   'Feld 6: Gehe 3 Felder zurück' ViewGroup x156 y509 w24 h47
+   'Feld 5: Trinke einen Schluck und würfle noch einmal' ViewGroup x180 y509 w24 h47
+   'Feld 4: Keiner trinkt' ViewGroup x204 y509 w24 h47
+   'Feld 3: KARTE' ViewGroup x228 y509 w24 h47
+   'Feld 2: Trinke einen Kurzen' ViewGroup x251 y509 w24 h47
+   'Feld 1: Trinke einen Schluck' ViewGroup x275 y509 w24 h47
+   'Feld 0: START / ZIEL' ViewGroup x299 y509 w47 h47
+   'Bierdeckel und Spielende' Button x12 y31 w42 h42
+   'Auswertung' Button x183 y31 w42 h42
+   'Einstellungen' Button x233 y31 w42 h42
+   'Bierdeckel: 0 Schlücke, 0 Shots, 0 Gläser auf ex' Button x283 y31 w65 h42
+   '0' TextView x323 y41 w10 h23
+   'Max ist dran' TextView x126 y123 w148 h36
+   'Würfeln' Button x55 y640 w250 h74
+   'Würfeln' TextView x137 y662 w86 h31
+== 24-brett-bewegt (256s)
+== 25-einstellungen (262s)
+   'Schließen' ViewGroup x0 y0 w360 h780
+   'Feld 21: STRIPTEASE BAR' ViewGroup x14 y224 w47 h47
+   'Feld 22: Trinke einen Schluck' ViewGroup x61 y224 w26 h47
+   'Feld 23: Trinke einen Kurzen und gehe 2 Felder zurück' ViewGroup x88 y224 w26 h47
+   'Feld 24: KARTE' ViewGroup x114 y224 w26 h47
+   'Feld 25: Mit 1, 3 oder 5 darfst du weiter' ViewGroup x140 y224 w27 h47
+   'Feld 26: Du musst austrinken' ViewGroup x167 y224 w26 h47
+   'Feld 27: Wähle, wer mit dir 2 Schlücke trinkt' ViewGroup x193 y224 w26 h47
+   'Feld 28: Gehe 3 Felder zurück' ViewGroup x220 y224 w26 h47
+   'Feld 29: KARTE' ViewGroup x246 y224 w27 h47
+   'Feld 30: Der Letzte trinkt 2 Schlücke' ViewGroup x273 y224 w26 h47
+   'Feld 31: AUSNÜCHTERUNG' ViewGroup x299 y224 w47 h47
+   'Feld 20: Der Letzte trinkt 2 Schlücke' ViewGroup x14 y271 w47 h26
+   'Feld 32: Gehe zurück in die Striptease Bar' ViewGroup x299 y271 w47 h24
+   'Feld 19: Alle außer dir trinken' ViewGroup x14 y298 w47 h26
+   'Feld 33: Alle in Jeans trinken' ViewGroup x299 y295 w47 h24
+   'Feld 18: KARTE' ViewGroup x14 y324 w47 h26
+   'Feld 34: Alle außer dir trinken einen Kurzen' ViewGroup x299 y319 w47 h24
+   'Feld 17: Beide Nachbarn trinken einen Kurzen' ViewGroup x14 y350 w47 h27
+   'Feld 35: KARTE' ViewGroup x299 y343 w47 h24
+   'Feld 16: Der Jüngste trinkt einen Schluck' ViewGroup x14 y377 w47 h26
+   'Feld 36: Jeder würfelt, wer mit der höchsten Zahl trinkt zwe' ViewGroup x299 y366 w47 h24
+   'Feld 15: Trinke einen Kurzen' ViewGroup x14 y403 w47 h26
+   'THEKE – alle trinken' TextView x110 y389 w87 h12
+   'Feld 37: KARTE' ViewGroup x299 y390 w47 h24
+   'Feld 14: KARTE' ViewGroup x14 y430 w47 h26
+   'STRIPTEASE – 2 Kurze oder ausziehen' TextView x110 y414 w159 h13
+   'Feld 38: Der Erste und der Letzte stoßen an' ViewGroup x299 y414 w47 h24
+   'AUSNÜCHTERUNG – 1 Runde aussetzen' TextView x110 y440 w167 h13
+   'Feld 13: Tausche deine Figur mit dem rechten Nachbarn' ViewGroup x14 y456 w47 h27
+   'Feld 39: Tausche deine Spielfigur mit dem Letzten' ViewGroup x299 y438 w47 h24
+   'Feld 12: Trinke einen Schluck' ViewGroup x14 y483 w47 h26
+   'Feld 40: Gehe 5 Felder zurück' ViewGroup x299 y461 w47 h24
+   'Feld 41: Steh auf und trinke dein Getränk aus' ViewGroup x299 y485 w47 h24
+   'Feld 11: THEKE' ViewGroup x14 y509 w47 h47
+   'Feld 10: Trinke mit beiden Nachbarn 3 Schlücke' ViewGroup x61 y509 w24 h47
+   'Feld 9: Zurück auf Start' ViewGroup x85 y509 w24 h47
+   'Feld 8: KARTE' ViewGroup x109 y509 w24 h47
+   'Feld 7: Wähle, wer mit dir einen Kurzen trinkt' ViewGroup x133 y509 w24 h47
+   'Feld 6: Gehe 3 Felder zurück' ViewGroup x156 y509 w24 h47
+   'Feld 5: Trinke einen Schluck und würfle noch einmal' ViewGroup x180 y509 w24 h47
+   'Feld 4: Keiner trinkt' ViewGroup x204 y509 w24 h47
+   'Feld 3: KARTE' ViewGroup x228 y509 w24 h47
+   'Feld 2: Trinke einen Kurzen' ViewGroup x251 y509 w24 h47
+   'Feld 1: Trinke einen Schluck' ViewGroup x275 y509 w24 h47
+   'Feld 0: START / ZIEL' ViewGroup x299 y509 w47 h47
+   'Standard-Strafe bei "Nicht gemacht"' TextView x45 y213 w269 h22
+   'Weniger' Button x90 y243 w48 h48
+   '−' TextView x107 y252 w15 h30
+   '3' TextView x152 y245 w56 h44
+   'Mehr' Button x222 y243 w48 h48
+   '+' TextView x239 y252 w15 h30
+   '1 Kurzer = wie viele Schlücke (Statistik)' TextView x38 y309 w284 h44
+   'Weniger' Button x90 y361 w48 h48
+   '−' TextView x107 y370 w15 h30
+   '3' TextView x152 y363 w56 h44
+   'Mehr' Button x222 y361 w48 h48
+   '+' TextView x239 y370 w15 h30
+   'Alkoholfreie Getränke sind jederzeit erlaubt. Trinkt in Maße' TextView x38 y427 w284 h57
+   'Spiel beenden & Auswertung zeigen' Button x73 y502 w215 h72
+   'Spiel beenden & Auswertung zeigen' TextView x97 y512 w167 h52
+   'Weiter spielen' Button x93 y694 w174 h62
+   'Weiter spielen' TextView x117 y712 w126 h26
+   'Bierdeckel und Spielende' Button x12 y31 w42 h42
+   'Auswertung' Button x183 y31 w42 h42
+   'Einstellungen' Button x233 y31 w42 h42
+   'Bierdeckel: 0 Schlücke, 0 Shots, 0 Gläser auf ex' Button x283 y31 w65 h42
+   '0' TextView x323 y41 w10 h23
+   'Max ist dran' TextView x126 y123 w148 h36
+   'Würfeln' Button x55 y640 w250 h74
+   'Würfeln' TextView x135 y661 w90 h32
+== 26-auswertung (272s)
+   'Schließen' ViewGroup x0 y0 w360 h780
+   'Feld 21: STRIPTEASE BAR' ViewGroup x14 y224 w47 h47
+   'Feld 22: Trinke einen Schluck' ViewGroup x61 y224 w26 h47
+   'Feld 23: Trinke einen Kurzen und gehe 2 Felder zurück' ViewGroup x88 y224 w26 h47
+   'Feld 24: KARTE' ViewGroup x114 y224 w26 h47
+   'Feld 25: Mit 1, 3 oder 5 darfst du weiter' ViewGroup x140 y224 w27 h47
+   'Feld 26: Du musst austrinken' ViewGroup x167 y224 w26 h47
+   'Feld 27: Wähle, wer mit dir 2 Schlücke trinkt' ViewGroup x193 y224 w26 h47
+   'Feld 28: Gehe 3 Felder zurück' ViewGroup x220 y224 w26 h47
+   'Feld 29: KARTE' ViewGroup x246 y224 w27 h47
+   'Feld 30: Der Letzte trinkt 2 Schlücke' ViewGroup x273 y224 w26 h47
+   'Feld 31: AUSNÜCHTERUNG' ViewGroup x299 y224 w47 h47
+   'Feld 20: Der Letzte trinkt 2 Schlücke' ViewGroup x14 y271 w47 h26
+   'Feld 32: Gehe zurück in die Striptease Bar' ViewGroup x299 y271 w47 h24
+   'Feld 19: Alle außer dir trinken' ViewGroup x14 y298 w47 h26
+   'Feld 33: Alle in Jeans trinken' ViewGroup x299 y295 w47 h24
+   'Feld 18: KARTE' ViewGroup x14 y324 w47 h26
+   'Feld 34: Alle außer dir trinken einen Kurzen' ViewGroup x299 y319 w47 h24
+   'Feld 17: Beide Nachbarn trinken einen Kurzen' ViewGroup x14 y350 w47 h27
+   'Feld 35: KARTE' ViewGroup x299 y343 w47 h24
+   'Feld 16: Der Jüngste trinkt einen Schluck' ViewGroup x14 y377 w47 h26
+   'Feld 36: Jeder würfelt, wer mit der höchsten Zahl trinkt zwe' ViewGroup x299 y366 w47 h24
+   'Feld 15: Trinke einen Kurzen' ViewGroup x14 y403 w47 h26
+   'THEKE – alle trinken' TextView x110 y389 w87 h12
+   'Feld 37: KARTE' ViewGroup x299 y390 w47 h24
+   'Feld 14: KARTE' ViewGroup x14 y430 w47 h26
+   'STRIPTEASE – 2 Kurze oder ausziehen' TextView x110 y414 w159 h13
+   'Feld 38: Der Erste und der Letzte stoßen an' ViewGroup x299 y414 w47 h24
+   'AUSNÜCHTERUNG – 1 Runde aussetzen' TextView x110 y440 w167 h13
+   'Feld 13: Tausche deine Figur mit dem rechten Nachbarn' ViewGroup x14 y456 w47 h27
+   'Feld 39: Tausche deine Spielfigur mit dem Letzten' ViewGroup x299 y438 w47 h24
+   'Feld 12: Trinke einen Schluck' ViewGroup x14 y483 w47 h26
+   'Feld 40: Gehe 5 Felder zurück' ViewGroup x299 y461 w47 h24
+   'Feld 41: Steh auf und trinke dein Getränk aus' ViewGroup x299 y485 w47 h24
+   'Feld 11: THEKE' ViewGroup x14 y509 w47 h47
+   'Feld 10: Trinke mit beiden Nachbarn 3 Schlücke' ViewGroup x61 y509 w24 h47
+   'Feld 9: Zurück auf Start' ViewGroup x85 y509 w24 h47
+   'Feld 8: KARTE' ViewGroup x109 y509 w24 h47
+   'Feld 7: Wähle, wer mit dir einen Kurzen trinkt' ViewGroup x133 y509 w24 h47
+   'Feld 6: Gehe 3 Felder zurück' ViewGroup x156 y509 w24 h47
+   'Feld 5: Trinke einen Schluck und würfle noch einmal' ViewGroup x180 y509 w24 h47
+   'Feld 4: Keiner trinkt' ViewGroup x204 y509 w24 h47
+   'Feld 3: KARTE' ViewGroup x228 y509 w24 h47
+   'Feld 2: Trinke einen Kurzen' ViewGroup x251 y509 w24 h47
+   'Feld 1: Trinke einen Schluck' ViewGroup x275 y509 w24 h47
+   'Feld 0: START / ZIEL' ViewGroup x299 y509 w47 h47
+   '1' TextView x30 y295 w20 h28
+   'Max' TextView x108 y288 w147 h23
+   '0' TextView x131 y311 w8 h19
+   '0' TextView x172 y311 w8 h19
+   '0' TextView x213 y311 w8 h19
+   '0' TextView x289 y284 w17 h36
+   'in Schlücken' TextView x264 y320 w66 h15
+   '2' TextView x30 y379 w20 h28
+   'Anna' TextView x108 y372 w147 h23
+   '0' TextView x131 y395 w8 h19
+   '0' TextView x172 y395 w8 h19
+   '0' TextView x213 y395 w8 h19
+   '0' TextView x289 y368 w17 h36
+   'in Schlücken' TextView x264 y404 w66 h15
+   '3' TextView x30 y463 w20 h28
+   'Ben' TextView x108 y456 w147 h23
+   '0' TextView x131 y479 w8 h19
+   '0' TextView x172 y479 w8 h19
+   '0' TextView x213 y479 w8 h19
+   '0' TextView x289 y452 w17 h36
+   'in Schlücken' TextView x264 y488 w66 h15
+   'Weiter spielen' Button x93 y694 w174 h62
+   'Weiter spielen' TextView x117 y712 w126 h26
+   'Bierdeckel und Spielende' Button x12 y31 w42 h42
+   'Auswertung' Button x183 y31 w42 h42
+   'Einstellungen' Button x233 y31 w42 h42
+   'Bierdeckel: 0 Schlücke, 0 Shots, 0 Gläser auf ex' Button x283 y31 w65 h42
+   '0' TextView x323 y41 w10 h23
+   'Max ist dran' TextView x126 y123 w148 h36
+   'Würfeln' Button x55 y640 w250 h74
+   'Würfeln' TextView x135 y661 w90 h32
+== 27-feld-1 (290s)
+  no dump: ERROR: could not get idle state.
+  no dump: ERROR: could not get idle state.
+  no dump: ERROR: could not get idle state.
+  no dump: ERROR: could not get idle state.
+  no dump: ERROR: could not get idle state.
+  no dump: ERROR: could not get idle state.
+  not found: Ich setze aus
+== 28-gross-start (373s)
+   'Spielmodus' Button x50 y668 w260 h74
+   'Spielmodus' TextView x112 y690 w135 h31
+== 29-gross-modi (380s)
+   'Zurück' Button x12 y31 w42 h42
+   'Tequila mit Bier mischen' TextView x63 y411 w233 h82
+   'Niveau: Dorfkinder' TextView x114 y474 w141 h38
+   'Stärke 3 von 5' ViewGroup x121 y503 w133 h39
+   'Entspannter Abend' TextView x66 y425 w231 h48
+   'Niveau: Flashclub' TextView x111 y461 w137 h34
+   'Stärke 2 von 5' ViewGroup x108 y490 w137 h36
+   'Cordes Modus' TextView x100 y413 w166 h35
+   'Niveau: sogenannte Kinderverarsche' TextView x61 y444 w246 h54
+   'Stärke 1 von 5' ViewGroup x115 y499 w142 h30
+   'Vorheriger Modus' Button x69 y614 w42 h42
+   'Nächster Modus' Button x249 y614 w42 h42
+   'Spiel starten' Button x45 y668 w270 h74
+   'Spiel starten' TextView x105 y690 w150 h31
+== 30-gross-spieler (404s)
+   'Zurück' Button x12 y38 w42 h42
+   'Name eingeben' EditText x18 y102 w256 h58
+   'Hinzufügen' Button x284 y102 w58 h58
+   'Max entfernen' Button x84 y297 w30 h30
+   'Anna entfernen' Button x198 y297 w30 h30
+   'Ben entfernen' Button x312 y297 w30 h30
+   'Max' TextView x47 y382 w38 h25
+   'Anna' TextView x157 y382 w47 h25
+   'Ben' TextView x277 y382 w34 h25
+   'Lisa entfernen' Button x198 y417 w30 h30
+   'Lisa' TextView x162 y502 w36 h25
+   'Weiter, mit 4 Leuten' Button x50 y644 w260 h74
+   'mit 4 Leuten' TextView x134 y685 w92 h22
+   'Weiter' TextView x141 y655 w78 h31
+== 31-gross-karte-1 (411s)
+   'Bierdeckel und Spielende' Button x12 y31 w42 h42
+   'Karte 1' TextView x135 y40 w66 h25
+   'Bierdeckel: 0 Schlücke, 0 Shots, 0 Gläser auf ex' Button x281 y31 w67 h42
+   '0' TextView x321 y39 w12 h26
+   'Themenspiel: Filme von Statham  Reihum nennt jeder ein Beisp' TextView x40 y301 w280 h159
+   'Wer ist raus?' TextView x20 y510 w320 h28
+   'trinkt 53221248554806310000 Schlücke' TextView x20 y539 w320 h45
+   'Max' Button x13 y596 w82 h104
+   'Max' TextView x39 y674 w31 h22
+   'Anna' Button x97 y596 w82 h104
+   'Anna' TextView x119 y674 w38 h22
+   'Ben' Button x181 y596 w82 h104
+   'Ben' TextView x208 y674 w28 h22
+   'Lisa' Button x265 y596 w82 h104
+   'Lisa' TextView x291 y674 w30 h22
+   'Skip (×5 Schlücke)' Button x107 y729 w146 h23
+   'Skip (×5 Schlücke)' TextView x107 y729 w146 h23
+  not found: Niemand trinkt
+== 32-gross-karte-2 (421s)
+   'Bierdeckel und Spielende' Button x12 y31 w42 h42
+   'Karte 1' TextView x135 y40 w66 h25
+   'Bierdeckel: 0 Schlücke, 0 Shots, 0 Gläser auf ex' Button x281 y31 w67 h42
+   '0' TextView x321 y39 w12 h26
+   'Themenspiel: Filme von Statham  Reihum nennt jeder ein Beisp' TextView x40 y301 w280 h159
+   'Wer ist raus?' TextView x20 y510 w320 h28
+   'trinkt 53221248554806310000 Schlücke' TextView x20 y539 w320 h45
+   'Max' Button x13 y596 w82 h104
+   'Max' TextView x39 y674 w31 h22
+   'Anna' Button x97 y596 w82 h104
+   'Anna' TextView x119 y674 w38 h22
+   'Ben' Button x181 y596 w82 h104
+   'Ben' TextView x208 y674 w28 h22
+   'Lisa' Button x265 y596 w82 h104
+   'Lisa' TextView x291 y674 w30 h22
+   'Skip (×5 Schlücke)' Button x107 y729 w146 h23
+   'Skip (×5 Schlücke)' TextView x107 y729 w146 h23
+  not found: Niemand trinkt
+== 33-gross-karte-3 (431s)
+   'Bierdeckel und Spielende' Button x12 y31 w42 h42
+   'Karte 1' TextView x135 y40 w66 h25
+   'Bierdeckel: 0 Schlücke, 0 Shots, 0 Gläser auf ex' Button x281 y31 w67 h42
+   '0' TextView x321 y39 w12 h26
+   'Themenspiel: Filme von Statham  Reihum nennt jeder ein Beisp' TextView x40 y301 w280 h159
+   'Wer ist raus?' TextView x20 y510 w320 h28
+   'trinkt 53221248554806310000 Schlücke' TextView x20 y539 w320 h45
+   'Max' Button x13 y596 w82 h104
+   'Max' TextView x39 y674 w31 h22
+   'Anna' Button x97 y596 w82 h104
+   'Anna' TextView x119 y674 w38 h22
+   'Ben' Button x181 y596 w82 h104
+   'Ben' TextView x208 y674 w28 h22
+   'Lisa' Button x265 y596 w82 h104
+   'Lisa' TextView x291 y674 w30 h22
+   'Skip (×5 Schlücke)' Button x107 y729 w146 h23
+   'Skip (×5 Schlücke)' TextView x107 y729 w146 h23
+  not found: Niemand trinkt
+== 34-schmal-start (452s)
+   'Spielmodus' Button x30 y581 w260 h74
+   'Spielmodus' TextView x99 y603 w121 h31
+== 35-schmal-modi (458s)
+   'Zurück' Button x12 y31 w42 h42
+   'Tequila mit Bier mischen' TextView x54 y359 w207 h78
+   'Niveau: Dorfkinder' TextView x104 y421 w117 h32
+   'Stärke 3 von 5' ViewGroup x99 y445 w133 h39
+   'Entspannter Abend' TextView x59 y372 w208 h46
+   'Niveau: Flashclub' TextView x105 y407 w112 h28
+   'Stärke 2 von 5' ViewGroup x89 y432 w137 h36
+   'Cordes Modus' TextView x88 y360 w150 h34
+   'Niveau: sogenannte Kinderverarsche' TextView x55 y391 w219 h46
+   'Stärke 1 von 5' ViewGroup x95 y439 w142 h30
+   'Vorheriger Modus' Button x49 y527 w42 h42
+   'Nächster Modus' Button x229 y527 w42 h42
+   'Spiel starten' Button x25 y581 w270 h74
+   'Spiel starten' TextView x93 y603 w134 h31
+== 36-schmal-spieler (482s)
+   'Zurück' Button x12 y38 w42 h42
+   'Name eingeben' EditText x18 y102 w216 h58
+   'Hinzufügen' Button x244 y102 w58 h58
+   'Max entfernen' Button x121 y257 w30 h30
+   'Anna entfernen' Button x235 y257 w30 h30
+   'Max' TextView x87 y341 w31 h22
+   'Anna' TextView x198 y341 w39 h22
+   'Ben entfernen' Button x121 y374 w30 h30
+   'Lisa entfernen' Button x235 y374 w30 h30
+   'Ben' TextView x89 y458 w29 h22
+   'Lisa' TextView x202 y458 w31 h22
+   'Weiter, mit 4 Leuten' Button x30 y557 w260 h74
+   'mit 4 Leuten' TextView x121 y600 w77 h18
+   'Weiter' TextView x125 y570 w70 h31
+== 37-schmal-karte-1 (490s)
+   'Bierdeckel und Spielende' Button x12 y31 w42 h42
+   'Karte 1' TextView x121 y41 w54 h22
+   'Bierdeckel: 0 Schlücke, 0 Shots, 0 Gläser auf ex' Button x243 y31 w65 h42
+   '0' TextView x283 y40 w10 h23
+   'Themenspiel: Filme von Statham  Reihum nennt jeder ein Beisp' TextView x40 y281 w240 h135
+   'Wer ist raus?' TextView x20 y465 w280 h26
+   'trinkt 25365269295354270000 Schlücke' TextView x20 y492 w280 h19
+   'Max' Button x13 y523 w72 h90
+   'Max' TextView x36 y591 w25 h18
+   'Anna' Button x87 y523 w72 h90
+   'Anna' TextView x107 y591 w31 h18
+   'Ben' Button x161 y523 w72 h90
+   'Ben' TextView x185 y591 w23 h18
+   'Lisa' Button x235 y523 w72 h90
+   'Lisa' TextView x258 y591 w25 h18
+   'Skip (×5 Schlücke)' Button x100 y644 w121 h19
+   'Skip (×5 Schlücke)' TextView x100 y644 w121 h19
+  not found: Niemand trinkt
+== 38-schmal-karte-2 (499s)
+   'Bierdeckel und Spielende' Button x12 y31 w42 h42
+   'Karte 1' TextView x121 y41 w54 h22
+   'Bierdeckel: 0 Schlücke, 0 Shots, 0 Gläser auf ex' Button x243 y31 w65 h42
+   '0' TextView x283 y40 w10 h23
+   'Themenspiel: Filme von Statham  Reihum nennt jeder ein Beisp' TextView x40 y281 w240 h135
+   'Wer ist raus?' TextView x20 y465 w280 h26
+   'trinkt 25365269295354270000 Schlücke' TextView x20 y492 w280 h19
+   'Max' Button x13 y523 w72 h90
+   'Max' TextView x36 y591 w25 h18
+   'Anna' Button x87 y523 w72 h90
+   'Anna' TextView x107 y591 w31 h18
+   'Ben' Button x161 y523 w72 h90
+   'Ben' TextView x185 y591 w23 h18
+   'Lisa' Button x235 y523 w72 h90
+   'Lisa' TextView x258 y591 w25 h18
+   'Skip (×5 Schlücke)' Button x100 y644 w121 h19
+   'Skip (×5 Schlücke)' TextView x100 y644 w121 h19
+  not found: Niemand trinkt
+== 39-schmal-karte-3 (509s)
+   'Bierdeckel und Spielende' Button x12 y31 w42 h42
+   'Karte 1' TextView x121 y41 w54 h22
+   'Bierdeckel: 0 Schlücke, 0 Shots, 0 Gläser auf ex' Button x243 y31 w65 h42
+   '0' TextView x283 y40 w10 h23
+   'Themenspiel: Filme von Statham  Reihum nennt jeder ein Beisp' TextView x40 y281 w240 h135
+   'Wer ist raus?' TextView x20 y465 w280 h26
+   'trinkt 25365269295354270000 Schlücke' TextView x20 y492 w280 h19
+   'Max' Button x13 y523 w72 h90
+   'Max' TextView x36 y591 w25 h18
+   'Anna' Button x87 y523 w72 h90
+   'Anna' TextView x107 y591 w31 h18
+   'Ben' Button x161 y523 w72 h90
+   'Ben' TextView x185 y591 w23 h18
+   'Lisa' Button x235 y523 w72 h90
+   'Lisa' TextView x258 y591 w25 h18
+   'Skip (×5 Schlücke)' Button x100 y644 w121 h19
+   'Skip (×5 Schlücke)' TextView x100 y644 w121 h19
+  not found: Niemand trinkt
+crashes: none
+js errors: 
