@@ -17,7 +17,10 @@ nohup $ANDROID_HOME/emulator/emulator -avd phone -no-window -no-audio -no-boot-a
 adb=$ANDROID_HOME/platform-tools/adb
 timeout 400 $adb wait-for-device shell 'while [ -z "$(getprop sys.boot_completed)" ]; do sleep 2; done'
 sleep 8
-$adb shell cmd overlay enable com.android.internal.systemui.navbar.threebutton || true
+$adb shell cmd overlay enable-exclusive --category com.android.internal.systemui.navbar.threebutton || true
+sleep 3
+$adb shell cmd overlay list | grep -i navbar || true
+$adb shell dumpsys window displays | grep -iE 'navigationBars|mStable=' | head -4 || true
 $adb shell settings put global hide_error_dialogs 1
 $adb shell settings put secure show_ime_with_hard_keyboard 1
 $adb shell wm size; $adb shell wm density; $adb shell getprop ro.product.cpu.abilist

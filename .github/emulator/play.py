@@ -75,9 +75,13 @@ def moving(name):
     """The picture as people see it, with everything moving."""
     motion(True); time.sleep(1.2); shot(name, dump=False); motion(False)
 
+def random_numbers():
+    """The translation of ARM code on the emulator spoils random numbers, this tells whether they are fine."""
+    return [l for l, _, _ in nodes() if re.search(r"\d{6,}", l)]
+
 def cards(prefix, amount):
     for i in range(1, amount + 1):
-        shot(f"{prefix}karte-{i}")
+        shot(f"{prefix}karte-{i}"); say("   huge numbers:", random_numbers() or "none")
         if i == 1 and not prefix: moving("karte-1-bewegt")
         if tap("Skip (", 1.0, must=False) and tap("Niemand trinkt", 0.6, must=False): pass
         time.sleep(2.2)
@@ -95,8 +99,7 @@ names("Max", "Anna", "Ben"); tap("Weiter", 3); shot("brett-intro"); tap("Los geh
 tap("Einstellungen", 1.8); shot("einstellungen"); tap("Weiter spielen", 1.5)
 tap("Auswertung", 1.8, must=False); shot("auswertung"); tap("Weiter spielen", 1.5)
 for i in range(1, 4):
-    tap("Würfeln", 8); shot(f"feld-{i}")
-    for label in ("Max trinkt", "Gemacht", "Weiter", "Prost!", "Trinken"): pass
+    tap("Würfeln", 9); shot(f"feld-{i}")
     if not tap("Ich setze aus", 3, must=False): break
 
 sh("settings", "put", "system", "font_scale", "1.3"); time.sleep(2)

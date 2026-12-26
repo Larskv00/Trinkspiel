@@ -6,16 +6,27 @@ on:
 permissions:
   contents: write
 jobs:
-  release:
+  x86:
     runs-on: ubuntu-24.04
-    timeout-minutes: 30
+    timeout-minutes: 45
     steps:
       - uses: actions/checkout@v7
+      - uses: actions/setup-node@v7
+        with:
+          node-version: 22
+          cache: npm
+      - uses: actions/setup-java@v6
+        with:
+          distribution: temurin
+          java-version: 17
+          cache: gradle
+          cache-dependency-path: package-lock.json
+      - run: npm ci
+      - run: npx expo prebuild --platform android --no-install
+      - working-directory: android
+        run: ./gradlew assembleRelease --no-daemon --console=plain -PreactNativeArchitectures=x86_64 -Pexpo.useLegacyPackaging=true
       - run: .github/emulator/start.sh 34
-      - name: Install the released app
-        run: |
-          curl -sL -o app.apk "https://github.com/$GITHUB_REPOSITORY/releases/latest/download/Chillig-Trinken.apk"
-          adb install app.apk
-      - run: timeout 1300 python3 .github/emulator/play.py shots
+      - run: adb install android/app/build/outputs/apk/release/app-release.apk
+      - run: timeout 900 python3 .github/emulator/play.py shots
       - if: always()
-        run: .github/emulator/keep.sh claude/emulator-shots-release
+        run: .github/emulator/keep.sh claude/emulator-shots-x86
